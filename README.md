@@ -1,9 +1,12 @@
 # Aether Drift — Chart the Kepler Verge
 
-![make.fun — Make the best space exploration game](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/xufan06/aether-drift-space-game-makefun/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/xufan06/aether-drift-space-game-makefun/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 An original space exploration game for the make.fun bounty
-**“Make the best space exploration game”**.
+**“Make the best space exploration game”** — see the bounty page:
+https://make.fun/bounty/best-space-exploration-game-20261204-1200
 
 Seven worlds circle one star in the Kepler Verge. You fly the survey ship
 *Aether Drift*: thrust and drift with real momentum, get close to a world and
